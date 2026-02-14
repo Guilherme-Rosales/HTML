@@ -1,0 +1,34 @@
+<a href="./04_atividade.html" >🔄 Voltar</a>
+
+<h1>DOM</h1>
+<p>Manipular HTML usando Javascript</p>
+<hr/>
+
+<p class="texto_da_mensagem" >Aqui aparecerá uma mensagem</p>
+<button onclick="trocarMensagem()">Trocar Texto</button>
+
+<hr/>
+
+<p class="clima"></p>
+<button onclick="clima_Sol()">🌞🌞🌞</button>
+<button onclick="clima_Lua()">🌘🌑🌚</button>
+
+<script>
+
+    function trocarMensagem (){
+
+        let mensagem = "Acredite nos seus sonhos!"
+        document.querySelector(".texto_da_mensagem").innerHTML = mensagem
+    }
+
+ function clima_Sol (){
+    let mensagemsol = "Bom dia!"
+    document.querySelector(".clima").innerHTML = mensagemsol
+ }
+
+ function clima_Lua (){
+   let mensagemlua = "Boa noite!"
+    document.querySelector(".clima").innerHTML = mensagemlua
+ }
+    
+</script>

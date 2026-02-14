@@ -1,0 +1,48 @@
+<a href="./04_atividade.html" >🔄 Voltar</a>
+
+<h1>Funções</h1>
+<p>Como criar funções em Javascript e misturar com HTML</p>
+<button onclick="mostrarMensagem()"> Mostrar Mensagem</button>
+<button onclick="mostrarSalario()">Mostrar Salário</button>
+<button onclick="outraMensagem()">Outra Mensagem</button>
+
+<script>
+
+    function mostrarMensagem (){
+        
+        let usuario = "Guilherme"
+        alert("Seja bem-vindo, " +usuario)
+
+    }
+
+    function mostrarSalario (){
+
+        let salario = 1500
+        let bonus = 200
+        let inss = 30
+        let total = (salario+bonus)-inss
+
+        alert("O salário é de R$" +salario + " e o bonus é de R$"+bonus +"\nPorém será descontado R$" + inss +" do INSS" +"\n\n O total a receber é de R$"+ total)
+       
+    }
+
+    function outraMensagem(){
+
+        let nome = prompt("Digite seu Nome")
+
+        if (nome == null || nome == "" || nome.length <=2 ){
+            alert("Nome inválido. Tente novamente")
+            outraMensagem()
+            return
+        }
+
+
+        alert("Seja bem-vindo! " +nome)
+
+    }
+</script>
+
+
+
+
+
